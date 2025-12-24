@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.0.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "sp-fx-project",
+    "libraryId": "fe59d24d-d3dc-4955-a888-deec184b7c60",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "sp-fx-project",
+    "solutionShortDescription": "sp-fx-project description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
